@@ -2,7 +2,7 @@
 Bevat alle informatie die benodigd is om een applicatie op te zetten. Hieronder volgt de inhoud van deze repository.
 
 ## applicatiearchitectuur
-<Applicatiearchitectuur en WebAPI – basistemplate.md>
+<Applicatiearchitectuur-WebAPI.md>
 Bevat alle aandachtspunten voor .NET backend applicaties die geadresseerd moeten worden.
 ## scripts
 1. <ApplicationTemplate@dotnet.ps1> PowerShell script om het skeleton van een .NET applicatie op te zetten volgens clean architecture principes.
