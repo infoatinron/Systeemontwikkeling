@@ -10,12 +10,18 @@ De vaste stappen die gevolgd worden om een wijziging van idee naar werkende appl
 - welke reviews en automatische controles nodig zijn;
 - hoe wijzigingen worden samengevoegd, uitgebracht en uitgerold;
 - hoe je terugdraait als een release problemen veroorzaakt.
-## Scripts
-* [ApplicationTemplate@dotnet.ps1](ApplicationTemplate%40dotnet.ps1)<br>
-Script om het skeleton van een .NET applicatie op te zetten volgens clean architecture principes.
-* [Run_ApplicationTemplate@dotnet.ps1](Run_ApplicationTemplate%40dotnet.ps1)<br>PowerShell script om het template te runnen.
+## API’s
+...
 ## Testen
 ### Functioneel testen
 * functioneel testen.md
 ### Unit testing
 * Unit testing.md
+## Beveiliging
+---
+## Deployment
+...
+## Scripts
+* [ApplicationTemplate@dotnet.ps1](ApplicationTemplate%40dotnet.ps1)<br>
+Script om het skeleton van een .NET applicatie op te zetten volgens clean architecture principes.
+* [Run_ApplicationTemplate@dotnet.ps1](Run_ApplicationTemplate%40dotnet.ps1)<br>PowerShell script om het template te runnen.
