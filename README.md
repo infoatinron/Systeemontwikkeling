@@ -1,11 +1,11 @@
 # Systeemontwikkeling
 Bevat alle informatie die benodigd is om een applicatie op te zetten. Hieronder volgt de inhoud van deze repository.
 
-## applicatiearchitectuur
+## Architectuur
 Applicatiearchitectuur-WebAPI.md
 Bevat alle aandachtspunten voor .NET backend applicaties die geadresseerd moeten worden.
-## scripts
+## Scripts
 1. <ApplicationTemplate@dotnet.ps1> PowerShell script om het skeleton van een .NET applicatie op te zetten volgens clean architecture principes.
 2. <Run_ApplicationTemplate@dotnet.ps1> PowerShell script om het template te runnen.
-## testing
-functional testing.md
+## Testen
+functioneel testen.md
