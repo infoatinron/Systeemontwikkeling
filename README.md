@@ -11,16 +11,16 @@ De vaste stappen die gevolgd worden om een wijziging van idee naar werkende appl
 - hoe wijzigingen worden samengevoegd, uitgebracht en uitgerold;
 - hoe je terugdraait als een release problemen veroorzaakt.
 ## API’s
-...
+T.b.d.
 ## Testen
 ### Functioneel testen
 * functioneel testen.md
 ### Unit testing
 * Unit testing.md
 ## Beveiliging
----
+T.b.d.
 ## Deployment
-...
+T.b.d.
 ## Scripts
 * [ApplicationTemplate@dotnet.ps1](ApplicationTemplate%40dotnet.ps1)<br>
 Script om het skeleton van een .NET applicatie op te zetten volgens clean architecture principes.
