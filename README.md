@@ -13,7 +13,7 @@ De vaste stappen die gevolgd worden om een wijziging van idee naar werkende appl
 ## API’s
 T.b.d.
 ## Testen
-* functioneel testen.md
+* [functioneel testen.md](Functioneel%20testen.md)
 * Unit testing.md
 ## Beveiliging
 T.b.d.
