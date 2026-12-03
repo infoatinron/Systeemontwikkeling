@@ -1,7 +1,7 @@
 # Algemene ontwikkelrichtlijnen
 ## Architectuur
 ### Applicaties
-* [Applicatiearchitectuur-WebAPI.md](Applicatiearchitectuur-WebAPI.md)
+* [Applicatiearchitectuur-WebAPI.md](Applicatiearchitectuur-WebAPI.md)<br>
 Bevat alle aandachtspunten voor .NET backend applicaties die geadresseerd moeten worden.
 ## Scripts
 * [ApplicationTemplate@dotnet.ps1](ApplicationTemplate%40dotnet.ps1) PowerShell script om het skeleton van een .NET applicatie op te zetten volgens clean architecture principes.
