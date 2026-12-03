@@ -1,4 +1,4 @@
-# Systeemontwikkeling
+# Algemene ontwikkelrichtlijnen
 Bevat alle informatie die benodigd is om een applicatie op te zetten. Hieronder volgt de inhoud van deze repository.
 
 ## Architectuur
