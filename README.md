@@ -1,6 +1,6 @@
 # Algemene ontwikkelrichtlijnen
 ## Architectuur
-### Applicaties
+### Applicatie-architectuur
 * [Applicatiearchitectuur-WebAPI.md](Applicatiearchitectuur-WebAPI.md)<br>
 Bevat aandachtspunten voor .NET backend applicaties die geadresseerd moeten worden.
 ### Ontwikkelwerkwijze
