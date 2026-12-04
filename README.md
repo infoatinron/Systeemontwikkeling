@@ -21,7 +21,8 @@ Nieuwe onderdelen moeten passen binnen de bestaande architectuur en niet als los
 * Beproefde open source databases zoals bij voorkeur PostgreQSL. 
 
 ### API’s
-T.b.d.
+Een API (Application Programming Interface) is een afgesproken manier waarop softwaretoepassingen met elkaar kunnen communiceren en gegevens of functies kunnen uitwisselen.<br>
+Kort omschreven: Een API vormt de brug tussen twee systemen, zodat ze diensten of gegevens van elkaar kunnen gebruiken zonder te weten hoe de interne werking eruitziet.
 
 ### Testen
 T.b.d.
