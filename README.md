@@ -13,7 +13,7 @@ We werken onder architectuur hetgeen betekent dat de ontwikkeling wordt gestuurd
 
 De architectuur bepaalt hoe de software wordt opgebouwd. We nemen beslissingen binnen afgesproken kaders.<br>
 Aspecten zoals onderhoudbaarheid, schaalbaarheid, beveiliging, prestaties en integratie worden vooraf meegenomen.
-Nieuwe onderdelen moeten passen binnen de bestaande architectuur en niet als losse oplossingen worden toegevoegd.
+Nieuwe onderdelen moeten passen binnen de bestaande architectuur en niet als losse oplossingen worden toegevoegd (schaalbaarheid).
 
 ### Applicatiearchitectuur
 * Toepassing van clean architecture.
