@@ -16,7 +16,7 @@ Nieuwe onderdelen moeten passen binnen de bestaande architectuur en niet als los
 
 ### Applicatiearchitectuur
 * Toepassing van clean architecture.
-* Bbackend en frontend templates om snel en efficiënt het raamwerk van een applicatie op te zetten.
+* Backend en frontend templates om snel en efficiënt het raamwerk van een applicatie op te zetten.
 * Open source producten waarbij streng gelet wordt op de algehele maturity van componenten.
 * Beproefde open source databases zoals bij voorkeur PostgreQSL. 
 
