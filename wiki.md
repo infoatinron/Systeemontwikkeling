@@ -34,4 +34,5 @@ Doel:
 
 ### Techniek
 Framework (bijv. React):
-Eventuele voorkeuren of beperkingen:
+Eventuele voorkeuren of beperkingen:<br><br>
+Beschrijf vooral wat de gebruiker doet en wat het scherm daarna moet doen. Als iets nog niet vastligt, zet er gerust “nog te bepalen” bij; dan kan ik aannames markeren en gericht om aanvulling vragen.
