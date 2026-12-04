@@ -1,6 +1,6 @@
 # Systeemontwikkeling
 ### Agile way of working
-We werken volgens een agile aanpak die de betrokken stakeholders betrekt bij het design proces.<br>
+We werken volgens een agile aanpak die de betrokken stakeholders betrekt bij het design proces.</>
 Bij het ontwikkelproces maken we gebruik van artificial intelligence toepassingen zoals Codex.
 <!--- hoe werk wordt gepland en opgepakt;
 - hoe branches, commits en pull requests worden gebruikt;
