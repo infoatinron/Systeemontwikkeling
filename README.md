@@ -17,6 +17,7 @@ Nieuwe onderdelen moeten passen binnen de bestaande architectuur en niet als los
 ### Applicatie-architectuur
 * Gebruik van backend templates om snel en efficiënt het raamwerk van een applicatie op te zetten.
 * Zoveel mogelijk gebruik van open source producten.
+* Gebruik van beproefde open source databases zoals bij voorkeur PostgreQSL. 
 
 ### API’s
 T.b.d.
