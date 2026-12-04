@@ -1,14 +1,22 @@
 # Systeemontwikkeling
-### Way of working
-De vaste stappen die gevolgd worden om een wijziging van idee naar werkende applicatie te brengen: 
-- hoe werk wordt gepland en opgepakt;
+### Agile way of working
+We werken volgens een agile aanpak die stakeholder betrekken bij het design proces.
+<!--- hoe werk wordt gepland en opgepakt;
 - hoe branches, commits en pull requests worden gebruikt;
 - welke reviews en automatische controles nodig zijn;
 - hoe wijzigingen worden samengevoegd, uitgebracht en uitgerold;
-- hoe je terugdraait als een release problemen veroorzaakt.
+- hoe je terugdraait als een release problemen veroorzaakt.-->
 
 
-## Architectuur
+##3 Architectuur
+## Werken onder architectuur
+Als software onder architectuur wordt ontwikkeld, betekent dit dat de ontwikkeling wordt gestuurd door vooraf vastgestelde architectuurprincipes, richtlijnen en ontwerpkeuzes. De software wordt dus niet alleen gebouwd om de gewenste functionaliteit te leveren, maar ook om te passen binnen een bredere visie op structuur, kwaliteit en samenhang.
+Kort gezegd:
+De architectuur bepaalt hoe de software wordt opgebouwd.
+Ontwikkelaars nemen beslissingen binnen afgesproken kaders.
+Aspecten zoals onderhoudbaarheid, schaalbaarheid, beveiliging, prestaties en integratie worden vooraf meegenomen.
+Nieuwe onderdelen moeten passen binnen de bestaande architectuur en niet als losse oplossingen worden toegevoegd.
+
 ### Applicatie-architectuur
 * [Applicatiearchitectuur-WebAPI.md](Applicatiearchitectuur-WebAPI.md)<br>
 Bevat aandachtspunten voor .NET backend applicaties die geadresseerd moeten worden.
