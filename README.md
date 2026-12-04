@@ -15,9 +15,10 @@ Aspecten zoals onderhoudbaarheid, schaalbaarheid, beveiliging, prestaties en int
 Nieuwe onderdelen moeten passen binnen de bestaande architectuur en niet als losse oplossingen worden toegevoegd.
 
 ### Applicatiearchitectuur
-* Gebruik van backend en frontend templates om snel en efficiënt het raamwerk van een applicatie op te zetten.
-* Gebruik van open source producten waarbij streng gelet wordt op de algehele maturity van componenten.
-* Gebruik van beproefde open source databases zoals bij voorkeur PostgreQSL. 
+* Toepassing van clean architecture.
+* Bbackend en frontend templates om snel en efficiënt het raamwerk van een applicatie op te zetten.
+* Open source producten waarbij streng gelet wordt op de algehele maturity van componenten.
+* Beproefde open source databases zoals bij voorkeur PostgreQSL. 
 
 ### API’s
 T.b.d.
