@@ -14,7 +14,7 @@ Het makkelijkst is om het .drawio-bestand aan te leveren met daarnaast een korte
 
 Gebruik bijvoorbeeld dit sjabloon:
 ### Scherm of formulier
-Naam:
+Naam:<br>
 Doel:
 
 ### Velden
