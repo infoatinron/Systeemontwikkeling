@@ -15,20 +15,18 @@ Aspecten zoals onderhoudbaarheid, schaalbaarheid, beveiliging, prestaties en int
 Nieuwe onderdelen moeten passen binnen de bestaande architectuur en niet als losse oplossingen worden toegevoegd.
 
 ### Applicatie-architectuur
-* [Applicatiearchitectuur-WebAPI.md](Applicatiearchitectuur-WebAPI.md)<br>
-Bevat aandachtspunten voor .NET backend applicaties die geadresseerd moeten worden.
-### Ontwikkelwerkwijze
+* Gebruik van backend templates om snel en efficiënt het raamwerk van een applicatie op te zetten.
+* Zoveel mogelijk gebruik van open source producten.
+
 ## API’s
 T.b.d.
+
 ## Testen
-* [functioneel testen.md](Functioneel%20testen.md)
-* [Unit testing.md](Unit%20testing.md)
+T.b.d.
+
 ## Beveiliging
 T.b.d.
+
 ## Deployment
 T.b.d.
-## Scripts
-* [ApplicationTemplate@dotnet.ps1](ApplicationTemplate%40dotnet.ps1)<br>
-Script om het skeleton van een .NET applicatie op te zetten volgens clean architecture principes.
-* [Run_ApplicationTemplate@dotnet.ps1](Run_ApplicationTemplate%40dotnet.ps1)<br>
-Script om het template te runnen.
+
