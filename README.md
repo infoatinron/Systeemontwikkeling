@@ -8,7 +8,7 @@ We werken volgens een agile aanpak die stakeholder betrekken bij het design proc
 - hoe je terugdraait als een release problemen veroorzaakt.-->
 
 
-##3 Architectuur
+### Architectuur
 ## Werken onder architectuur
 Als software onder architectuur wordt ontwikkeld, betekent dit dat de ontwikkeling wordt gestuurd door vooraf vastgestelde architectuurprincipes, richtlijnen en ontwerpkeuzes. De software wordt dus niet alleen gebouwd om de gewenste functionaliteit te leveren, maar ook om te passen binnen een bredere visie op structuur, kwaliteit en samenhang.
 Kort gezegd:
