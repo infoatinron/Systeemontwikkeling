@@ -9,7 +9,7 @@ We werken volgens een agile aanpak die de betrokken stakeholders betrekt bij het
 
 ### Werken onder architectuur
 We werken onder architectuur hetgeen betekent dat de ontwikkeling wordt gestuurd door vooraf vastgestelde architectuurprincipes, richtlijnen en ontwerpkeuzes. De software wordt dus niet alleen gebouwd om de gewenste functionaliteit te leveren, maar ook om te passen binnen een bredere visie op structuur, kwaliteit en samenhang.<br>
-Kort gezegd:<br>
+
 De architectuur bepaalt hoe de software wordt opgebouwd. We nemen beslissingen binnen afgesproken kaders.<br>
 Aspecten zoals onderhoudbaarheid, schaalbaarheid, beveiliging, prestaties en integratie worden vooraf meegenomen.
 Nieuwe onderdelen moeten passen binnen de bestaande architectuur en niet als losse oplossingen worden toegevoegd.
@@ -21,8 +21,7 @@ Nieuwe onderdelen moeten passen binnen de bestaande architectuur en niet als los
 * Beproefde open source databases zoals bij voorkeur PostgreQSL. 
 
 ### API’s
-Een API (Application Programming Interface) is een afgesproken manier waarop softwaretoepassingen met elkaar kunnen communiceren en gegevens of functies kunnen uitwisselen.<br>
-Kort omschreven:<br>Een API vormt de brug tussen twee systemen, zodat ze diensten of gegevens van elkaar kunnen gebruiken zonder te weten hoe de interne werking eruitziet.
+Een API (Application Programming Interface) is een afgesproken manier waarop softwaretoepassingen met elkaar kunnen communiceren en gegevens of functies kunnen uitwisselen. Een API vormt de brug tussen twee systemen, zodat ze diensten of gegevens van elkaar kunnen gebruiken zonder te weten hoe de interne werking eruitziet.
 
 ### Testen
 T.b.d.
