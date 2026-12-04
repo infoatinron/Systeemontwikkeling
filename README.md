@@ -1,12 +1,11 @@
 # Systeemontwikkeling
 ### Agile way of working
-We werken volgens een agile aanpak die stakeholder betrekken bij het design proces.
+We werken volgens een agile aanpak die de betrokken stakeholders betrekt bij het design proces.
 <!--- hoe werk wordt gepland en opgepakt;
 - hoe branches, commits en pull requests worden gebruikt;
 - welke reviews en automatische controles nodig zijn;
 - hoe wijzigingen worden samengevoegd, uitgebracht en uitgerold;
 - hoe je terugdraait als een release problemen veroorzaakt.-->
-
 
 ### Werken onder architectuur
 Als software onder architectuur wordt ontwikkeld, betekent dit dat de ontwikkeling wordt gestuurd door vooraf vastgestelde architectuurprincipes, richtlijnen en ontwerpkeuzes. De software wordt dus niet alleen gebouwd om de gewenste functionaliteit te leveren, maar ook om te passen binnen een bredere visie op structuur, kwaliteit en samenhang.<br>
