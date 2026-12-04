@@ -1,5 +1,5 @@
 # Systeemontwikkeling
-### Agile way of working
+###Werken volgens het agile principe
 We werken volgens een agile aanpak die de betrokken stakeholders betrekt bij het design proces.<br>
 Bij het ontwikkelproces maken we gebruik van artificial intelligence toepassingen zoals Codex.
 <!--- hoe werk wordt gepland en opgepakt;
