@@ -14,7 +14,7 @@ De architectuur bepaalt hoe de software wordt opgebouwd. We nemen beslissingen b
 Aspecten zoals onderhoudbaarheid, schaalbaarheid, beveiliging, prestaties en integratie worden vooraf meegenomen.
 Nieuwe onderdelen moeten passen binnen de bestaande architectuur en niet als losse oplossingen worden toegevoegd.
 
-### Applicatie-architectuur
+### Applicatiearchitectuur
 * Gebruik van backend en frontend templates om snel en efficiënt het raamwerk van een applicatie op te zetten.
 * Gebruik van open source producten waarbij streng gelet wordt op de algehele maturity van componenten.
 * Gebruik van beproefde open source databases zoals bij voorkeur PostgreQSL. 
