@@ -29,7 +29,8 @@ Voor internettoepassingen worden WebAPI's gebruikt.
 Door gebruik van AI toepassingen kan een applicatie getest worden op zowel functioneel als technisch vlak.
 
 ### Beveiliging
-Veilige softwareontwikkeling vereist beveiligde communicatie (TLS/HTTPS), sterke authenticatie en autorisatie (OAuth, MFA), veilige opslag van gegevens (encryptie), naleving van OWASP-richtlijnen en continu onderhoud via patches, scans en monitoring. Dit verkleint de kans op datalekken, misbruik en cyberaanvallen.
+Veilige softwareontwikkeling vereist beveiligde communicatie (TLS/HTTPS), sterke authenticatie en autorisatie (OAuth, MFA), veilige opslag van gegevens (encryptie), naleving van OWASP-richtlijnen en continu onderhoud via patches, scans en monitoring. Dit verkleint de kans op datalekken, misbruik en cyberaanvallen.<br>
+Open source platformen zoals ForgeJo sluiten aan op de behoefte naar meer digitale autonomie.
 
 ### Deployment
 De huidige best practice is automatische deployment via een CI/CD-pipeline, bij voorkeur met containers (Docker) en orkestratie via Kubernetes. Azure DevOps, GitHub Actions, GitLab CI/CD en Jenkins behoren tot de meest gebruikte deploymentplatformen.
