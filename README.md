@@ -27,7 +27,7 @@ Een API (Application Programming Interface) is een afgesproken manier waarop sof
 Voor internettoepassingen worden WebAPI's gebruikt.
 
 ### Testen
-Door gebruik van AI toepassingen kan een applicatie getest worden op zowel functioneel als technisch vlak.
+Door gebruik van AI toepassingen kan een applicatie getest worden op zowel functioneel (FAT, GAT) als technisch vlak (unit testen, systeemtesten).
 
 ### Beveiliging
 Veilige softwareontwikkeling vereist beveiligde communicatie (TLS/HTTPS), sterke authenticatie en autorisatie (OAuth, MFA), veilige opslag van gegevens (encryptie), naleving van OWASP-richtlijnen en continu onderhoud via patches, scans en monitoring. Dit verkleint de kans op datalekken, misbruik en cyberaanvallen.
