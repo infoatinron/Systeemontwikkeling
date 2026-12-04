@@ -13,25 +13,25 @@ Het hoeft niet uitgebreid of technisch te worden beschreven. Een paar concrete v
 Het makkelijkst is om het .drawio-bestand aan te leveren met daarnaast een korte functionele beschrijving. Die beschrijving mag gewoon een .md, .txt of Word-bestand zijn; je kunt de tekst ook in je bericht zetten.
 
 Gebruik bijvoorbeeld dit sjabloon:
-## Scherm of formulier
+### Scherm of formulier
 Naam:
 Doel:
 
-## Velden
+### Velden
 - Naam: verplicht, tekst
 - E-mailadres: verplicht, geldig e-mailadres
 - Opmerking: optioneel
 
-## Gedrag
+### Gedrag
 - Als de gebruiker op Verzenden klikt:
   - Bij ongeldige invoer: toon foutmeldingen bij de betreffende velden
   - Bij geldige invoer: toon een bevestiging en …
 
-## Overige situaties
+### Overige situaties
 - Annuleren:
 - Teruggaan:
 - Laden of fout bij opslaan:
 
-## Techniek
+### Techniek
 Framework (bijv. React):
 Eventuele voorkeuren of beperkingen:
