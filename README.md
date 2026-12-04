@@ -26,11 +26,11 @@ Een API (Application Programming Interface) is een afgesproken manier waarop sof
 Voor internettoepassingen worden WebAPI's gebruikt.
 
 ### Testen
-T.b.d.
+Door gebruik van AI toepassingen kan een applicatie getest worden op zowel functioneel als technisch vlak.
 
 ### Beveiliging
-T.b.d.
+Veilige softwareontwikkeling vereist beveiligde communicatie (TLS/HTTPS), sterke authenticatie en autorisatie (OAuth, MFA), veilige opslag van gegevens (encryptie), naleving van OWASP-richtlijnen en continu onderhoud via patches, scans en monitoring. Dit verkleint de kans op datalekken, misbruik en cyberaanvallen.
 
 ### Deployment
-T.b.d.
+De huidige best practice is automatische deployment via een CI/CD-pipeline, bij voorkeur met containers (Docker) en orkestratie via Kubernetes. Azure DevOps, GitHub Actions, GitLab CI/CD en Jenkins behoren tot de meest gebruikte deploymentplatformen.
 
