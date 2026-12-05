@@ -12,7 +12,7 @@ De frontend kan bijvoorbeeld in React, Vue of gewone HTML/CSS worden gemaakt. Ki
 
 ## Proces in het kort
 ```
-1 Use cases uitwerken in draw.io
+1. Use cases uitwerken in draw.io
 2. User stories afleiden
 3. Acceptatiecriteria enformuliergedrag beschrijven
 4. Wireframes maken in draw.io
