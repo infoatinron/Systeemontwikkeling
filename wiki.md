@@ -182,7 +182,7 @@ Domain-Driven Design (DDD)
 SOLID-principes
 Microservices en/of modulaire architecturen
 UML- en architectuurmodellen
-Soft skills
+## Soft skills
 
 Naast techniek zijn deze vaardigheden waardevol:
 
@@ -190,7 +190,7 @@ Requirements analyseren
 Communiceren met gebruikers en stakeholders
 Probleemoplossend denken
 Testen en code reviews uitvoeren
-Praktisch profiel
+## Praktisch profiel
 
 Een moderne full-stack ontwikkelaar kan bijvoorbeeld:
 
