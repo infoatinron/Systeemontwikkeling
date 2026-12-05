@@ -173,9 +173,9 @@ OWASP Top 10-risico's
 Beveiligde authenticatie (OAuth2, OpenID Connect)
 Encryptie en veilig omgaan met gegevens
 Secure coding-principes
-## Architectuur en ontwerp
 
-Omdat je eerder geïnteresseerd was in softwareontwikkeling onder architectuur, is dit ook belangrijk:
+## Architectuur en ontwerp
+Softwareontwikkeling onder architectuur:
 
 Design patterns
 Domain-Driven Design (DDD)
