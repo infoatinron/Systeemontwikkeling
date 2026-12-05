@@ -132,7 +132,7 @@ Loop de frontend na aan de hand van de acceptatiecriteria. Controleer of de sche
 
 Een full-stack ontwikkelaar kan zowel de frontend (wat de gebruiker ziet) als de backend (de logica en data achter de schermen) ontwikkelen en onderhouden.
 
-Frontend-kennis
+## Frontend-kennis
 
 Een full-stack ontwikkelaar moet kunnen werken met:
 
@@ -140,7 +140,8 @@ HTML, CSS en JavaScript
 Moderne frameworks zoals React, Angular of Vue.js
 Responsive design voor desktop, tablet en mobiel
 Gebruiksvriendelijkheid (UX) en toegankelijkheid (accessibility)
-Backend-kennis
+
+## Backend-kennis
 
 Daarnaast moet hij of zij kennis hebben van:
 
@@ -148,14 +149,15 @@ Programmeertalen zoals C#, Java, Python, JavaScript (Node.js) of PHP
 API-ontwikkeling (REST en eventueel GraphQL)
 Authenticatie en autorisatie
 Businesslogica en server-side architectuur
-Databases
+
+## Databases
 
 Een full-stack ontwikkelaar moet kunnen werken met:
 
 Relationele databases zoals SQL Server, PostgreSQL of MySQL
 NoSQL-databases zoals MongoDB
 Datamodellering en query-optimalisatie
-DevOps en deployment
+## DevOps en deployment
 
 Steeds vaker behoort ook het volgende tot het takenpakket:
 
@@ -163,7 +165,7 @@ Git en versiebeheer
 CI/CD-pipelines (bijvoorbeeld GitHub Actions, Azure DevOps of GitLab CI/CD)
 Docker en containertechnologie
 Cloudplatformen zoals Azure, AWS of Google Cloud
-Security
+## Security
 
 Een goede full-stack ontwikkelaar begrijpt:
 
@@ -171,7 +173,7 @@ OWASP Top 10-risico's
 Beveiligde authenticatie (OAuth2, OpenID Connect)
 Encryptie en veilig omgaan met gegevens
 Secure coding-principes
-Architectuur en ontwerp
+## Architectuur en ontwerp
 
 Omdat je eerder geïnteresseerd was in softwareontwikkeling onder architectuur, is dit ook belangrijk:
 
