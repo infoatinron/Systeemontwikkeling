@@ -128,7 +128,7 @@ Loop de frontend na aan de hand van de acceptatiecriteria. Controleer of de sche
 - [ ] Het project en de documentatie zijn toegankelijk in GitHub
 - [ ] Het gewenste frontendframework is bekend
 
-### Full-stack development
+# Full-stack development
 
 Een full-stack ontwikkelaar kan zowel de frontend (wat de gebruiker ziet) als de backend (de logica en data achter de schermen) ontwikkelen en onderhouden.
 
