@@ -1,1 +1,7 @@
-
+docs/
+  use-cases.drawio
+  wireframes.drawio
+  user-stories.md
+  openapi.yaml
+backend/
+frontend/
