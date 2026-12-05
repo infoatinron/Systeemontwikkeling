@@ -12,7 +12,7 @@ De frontend kan bijvoorbeeld in React, Vue of gewone HTML/CSS worden gemaakt. Ki
 
 ## Proces in het kort
 
-```mermaid
+```
 flowchart TD
     A[Use cases uitwerken in draw.io] --> B[User stories afleiden]
     B --> C[Acceptatiecriteria en formuliergedrag beschrijven]
