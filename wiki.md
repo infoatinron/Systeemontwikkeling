@@ -11,6 +11,7 @@ Deze werkwijze beschrijft hoe we van een idee en ontwerp naar een frontend komen
 De frontend kan bijvoorbeeld in React, Vue of gewone HTML/CSS worden gemaakt. Kies het framework en eventuele technische voorkeuren voordat de frontend wordt uitgewerkt.
 
 ## Proces in het kort
+```
 
 ```
 flowchart TD
