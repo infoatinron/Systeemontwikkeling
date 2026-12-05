@@ -12,20 +12,17 @@ De frontend kan bijvoorbeeld in React, Vue of gewone HTML/CSS worden gemaakt. Ki
 
 ## Proces in het kort
 ```
-
+Use cases uitwerken in draw.io
+User stories afleiden
+Acceptatiecriteria enformuliergedrag beschrijven
+Wireframes maken in draw.io
+Backend en WebAPI bouwen inVisual Studio
+API-contract vastleggen metOpenAPI / Swagger
+Project en documentatieopnemen in GitHub
+Frontend maken in VS Code
+Frontend aansluiten op deWebAPI
+Resultaat nalopen aan de handvan de stories
 ```
-flowchart TD
-    A[Use cases uitwerken in draw.io] --> B[User stories afleiden]
-    B --> C[Acceptatiecriteria en formuliergedrag beschrijven]
-    C --> D[Wireframes maken in draw.io]
-    D --> E[Backend en WebAPI bouwen in Visual Studio]
-    E --> F[API-contract vastleggen met OpenAPI / Swagger]
-    F --> G[Project en documentatie opnemen in GitHub]
-    G --> H[Frontend maken in VS Code]
-    H --> I[Frontend aansluiten op de WebAPI]
-    I --> J[Resultaat nalopen aan de hand van de stories]
-```
-
 ## 1. Use cases maken
 
 Maak in draw.io een overzicht van de doelen die gebruikers met het systeem willen bereiken en de stappen die ze daarvoor doorlopen. Use cases helpen om de gewenste functionaliteit af te bakenen.
