@@ -34,7 +34,7 @@ Bewaar het originele `.drawio`-bestand in GitHub. Dat formaat is handig om het d
 Gebruik het draw.io-diagram voor het overzicht en zet de beschrijvingen in een apart Markdown-bestand, bijvoorbeeld docs/use-cases.md. Geef elke use case een vaste ID, zoals UC-01, en gebruik diezelfde ID in het diagram. Zo kan ik de diagrammen en beschrijvingen makkelijk aan elkaar koppelen.
 
 Je kunt dit sjabloon per use case kopiëren:
-```mermaid
+
 ## UC-01 — Aanvraag indienen
 
 **Doel:** Wat wil de gebruiker bereiken?  
@@ -54,7 +54,7 @@ Je kunt dit sjabloon per use case kopiëren:
 
 **Resultaat achteraf:** Wat is er veranderd of bereikt?  
 **Regels of opmerkingen:** Eventuele aanvullende voorwaarden.
-```
+
 ## 2. User stories en acceptatiecriteria opstellen
 
 Leid de stories af uit de use cases. Verwijs waar mogelijk naar de bijbehorende use case, zodat duidelijk blijft waar een story vandaan komt.
