@@ -35,6 +35,7 @@ Gebruik het draw.io-diagram voor het overzicht en zet de beschrijvingen in een a
 
 Je kunt dit sjabloon per use case kopiëren:
 
+```
 ## UC-01 — Aanvraag indienen
 
 **Doel:** Wat wil de gebruiker bereiken?  
@@ -54,7 +55,7 @@ Je kunt dit sjabloon per use case kopiëren:
 
 **Resultaat achteraf:** Wat is er veranderd of bereikt?  
 **Regels of opmerkingen:** Eventuele aanvullende voorwaarden.
-
+```
 ## 2. User stories en acceptatiecriteria opstellen
 
 Leid de stories af uit de use cases. Verwijs waar mogelijk naar de bijbehorende use case, zodat duidelijk blijft waar een story vandaan komt.
