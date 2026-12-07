@@ -1,5 +1,5 @@
 # Template dotnet WebAPI
-Dit template wordt gebruikt voor elk nieuw te bouwen systeem.
+Dit template wordt gebruikt voor elke nieuw te bouwen WebAPI.
 
 ### Run
 Om de template uit te voeren gebruik je dit bestand: [Run_ApplicationTemplate%40dotnet.ps1](https://github.com/infoatinron/Systeemontwikkeling/blob/main/scripts/Run_ApplicationTemplate%40dotnet.ps1)
