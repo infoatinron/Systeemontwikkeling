@@ -12,6 +12,8 @@ Variabelen:
 ### Codebase
 De inhoud van de template staat hier: [ApplicationTemplate@dotnet.ps1](https://github.com/infoatinron/Systeemontwikkeling/blob/main/scripts/ApplicationTemplate%40dotnet.ps1)
 
-
+### Git
+Voeg een .git map toe: git init
+Voeg een .gitignore file toe: touch .gitignore
 
 
