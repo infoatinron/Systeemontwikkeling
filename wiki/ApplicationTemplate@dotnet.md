@@ -13,7 +13,7 @@ Variabelen:
 De inhoud van de template staat hier: [ApplicationTemplate@dotnet.ps1](https://github.com/infoatinron/Systeemontwikkeling/blob/main/scripts/ApplicationTemplate%40dotnet.ps1)
 
 ### Git
-Voeg een .git map toe: git init<br>
-Voeg een .gitignore file toe: touch .gitignore
+1. Voeg een .git map toe: <b>git init</b><br>
+2. Voeg een .gitignore file toe: <b>touch .gitignore</b>
 
 
